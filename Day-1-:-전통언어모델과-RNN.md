@@ -2,9 +2,12 @@
 
 
 * 전통 언어 모델
+> 문장의 확률 = 다음 단어에 대한 예측 확률을 모두 곱하는 것 
+> ![image](https://github.com/hys50001/NLP-Study/assets/75110162/29bf60b6-984d-47fe-83fe-48cc7f69ba37)
 
-1. ㅇㄴ
-2. ㅇㄴㅇ
+
+
+
 
 
 
