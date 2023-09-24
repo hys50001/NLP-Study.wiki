@@ -3,7 +3,7 @@
 
 * 전통 언어 모델
 > 문장의 확률 = 다음 단어에 대한 예측 확률을 모두 곱하는 것 
-> ![image](https://github.com/hys50001/NLP-Study/assets/75110162/29bf60b6-984d-47fe-83fe-48cc7f69ba37
+![image](https://github.com/hys50001/NLP-Study/assets/75110162/1cbd74e5-8afa-4f46-9a2f-c87e929bfd4f)
 ![image](https://github.com/hys50001/NLP-Study/assets/75110162/0f8f51db-330c-4da3-8327-314964a9395e)
 카운트 기반의 접근의 문제: 학습 대상인 corpus 에서 An adorable little boy is 라는 단어 시퀀스가 존재하지 않는 경우 희소 문제 발생 
 
